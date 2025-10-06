@@ -1,0 +1,9 @@
+/.idea/
+/.vscode/
+/vendor/
+/node_modules/
+.env
+/public/storage
+/storage/*.key
+/storage/logs/
+.DS_Store
